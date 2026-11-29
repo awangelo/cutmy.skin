@@ -4,7 +4,7 @@ theme = "zola-bearblog"
 default_language = "en"
 
 compile_sass = true
-build_search_index = true
+build_search_index = false
 
 taxonomies = [{ name = "tags" }]
 
