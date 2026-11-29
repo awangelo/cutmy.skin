@@ -1,0 +1,50 @@
+base_url = "https://cutmy.skin/"
+title = "cutmy.skin"
+theme = "zola-bearblog"
+default_language = "en"
+
+compile_sass = true
+build_search_index = true
+
+taxonomies = [{ name = "tags" }]
+
+[translations]
+no_posts = "No posts yet"
+made_with = "Made with"
+table_of_contents = "Table of contents"
+language = "language"
+site = "site"
+
+[extra]
+date_format = "%Y-%m-%d"
+language_switcher = false
+webserver_sends_csp_headers = false
+
+[extra.table_of_contents]
+show = true
+max_level = 3
+visible_on_load = false
+
+[[extra.main_menu]]
+name = "Home"
+url = "@/_index.md"
+
+[[extra.main_menu]]
+name = "Dump"
+url = "@/dump/_index.md"
+
+[[extra.main_menu]]
+name = "Levy"
+url = "https://levy.cutmy.skin/"
+
+[[extra.main_menu]]
+name = "Hole"
+url = "https://hole.cutmy.skin/"
+
+[[extra.main_menu]]
+name = "Github"
+url = "https://github.com/awangelo"
+
+[[extra.main_menu]]
+name = "Last.fm"
+url = "https://www.last.fm/user/breachforums"
