@@ -1,6 +1,6 @@
 +++
 title = "Fonts"
-date = 2026-11-28
+date = 2026-11-29
 +++
 
 - [JetBrains Mono](https://archlinux.org/packages/extra/any/ttf-jetbrains-mono/)
@@ -12,7 +12,7 @@ date = 2026-11-28
 - [Cozette](https://github.com/the-moonwitch/Cozette) - Pixel bitmap.
 - [BigBlue Terminal](https://archlinux.org/packages/extra/any/ttf-bigblueterminal-nerd/) - Pixel, terminal style.
 - [Ubuntu Mono](https://archlinux.org/packages/extra/any/ttf-ubuntu-mono-nerd/)
-- [Monaco Nerd Font](https://aur.archlinux.org/packages/ttf-monaco-nerd-font-git)
-- [Sarasa Gothic](https://archlinux.org/packages/extra/any/ttf-sarasa-gothic/) - Programming font with full CJK coverage.
+- [Monaco Nerd Font](https://aur.archlinux.org/packages/ttf-monaco-nerd-font-git) - MacOS
+- [Sarasa Gothic](https://archlinux.org/packages/extra/any/ttf-sarasa-gothic/) - Full CJK coverage.
 - [Apple Emoji](https://aur.archlinux.org/packages/ttf-apple-emoji)
 - [codingfont.com](https://www.codingfont.com/) - Font battle.
