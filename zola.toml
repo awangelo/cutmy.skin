@@ -34,17 +34,17 @@ name = "Dump"
 url = "@/dump/_index.md"
 
 [[extra.main_menu]]
-name = "Levy"
-url = "https://levy.cutmy.skin/"
-
-[[extra.main_menu]]
 name = "Hole"
 url = "https://hole.cutmy.skin/"
 
 [[extra.main_menu]]
-name = "Github"
-url = "https://github.com/awangelo"
+name = "Levy"
+url = "https://levy.cutmy.skin/"
 
 [[extra.main_menu]]
 name = "Last.fm"
 url = "https://www.last.fm/user/breachforums"
+
+[[extra.main_menu]]
+name = "Github"
+url = "https://github.com/awangelo"
