@@ -1,6 +1,6 @@
 +++
 title = "Fonts"
-date = 2026-12-08
+date = 2026-12-10
 +++
 
 - [JetBrains Mono](https://archlinux.org/packages/extra/any/ttf-jetbrains-mono/)
@@ -15,5 +15,6 @@ date = 2026-12-08
 - [Ubuntu Mono](https://archlinux.org/packages/extra/any/ttf-ubuntu-mono-nerd/)
 - [Monaco Nerd Font](https://aur.archlinux.org/packages/ttf-monaco-nerd-font-git) - MacOS
 - [Sarasa Gothic](https://archlinux.org/packages/extra/any/ttf-sarasa-gothic/) - Full CJK coverage.
+- [Libron](https://aur.archlinux.org/packages/ttf-libron) - Reading.
 - [Apple Emoji](https://aur.archlinux.org/packages/ttf-apple-emoji)
 - [codingfont.com](https://www.codingfont.com/) - Font battle.
